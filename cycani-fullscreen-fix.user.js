@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         次元城动画 - 修复网页全屏切换集数后黑屏
 // @namespace    https://www.cycani.org/
-// @version      1.1.0
+// @version      1.1.1
 // @icon         https://www.cycani.org/favicon.ico
 // @description  修复播放器处于网页全屏时，用播放器控制条切换上一集/下一集后整页被黑色遮罩盖住、无法点击的问题；切换过程中尽可能复原网站应有的原生观看体验
 // @match        https://www.cycani.org/*
