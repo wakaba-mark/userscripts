@@ -1,6 +1,6 @@
 # userscripts
 
-个人维护的油猴脚本（Tampermonkey / Violentmonkey）。本仓库放**未上架**（Greasy Fork Unlisted）的脚本成品；已在 Greasy Fork 公开列出的脚本各自独立成库（见文末）。
+个人维护的油猴脚本（Tampermonkey / Violentmonkey）成品，均为 Greasy Fork 未上架（Unlisted）脚本。
 
 | 脚本 | 版本 | 适用站点 | 简介 | 安装 | Greasy Fork |
 | --- | --- | --- | --- | --- | --- |
@@ -10,12 +10,6 @@
 ## 安装
 
 先安装 [Tampermonkey](https://www.tampermonkey.net/) 或 [Violentmonkey](https://violentmonkey.github.io/)，再点击上表「安装」链接。
-
-## 独立仓库（已上架脚本）
-
-- 次元城动画 - 修复网页全屏切换集数后黑屏：<https://github.com/wakaba-mark/cycani-fullscreen-fix>（Greasy Fork 603072）
-- GameBanana 界面汉化：<https://github.com/wakaba-mark/gamebanana-zh>（Greasy Fork 613195）
-- NexusMods 界面汉化：<https://github.com/wakaba-mark/nexusmods-zh>（Greasy Fork 604540）
 
 ## 说明
 
